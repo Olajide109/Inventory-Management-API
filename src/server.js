@@ -26,4 +26,4 @@ app.use((req, res) => res.status(404).json({ error: 'Not found' }));
 app.use(errorHandler);
 
 const port = process.env.PORT || 3000;
-app.listen(port, () => console.log(Inventory API running on http://localhost:${port}));
+app.listen(port, () => console.log(`Inventory API running on http://localhost:${port}`));
